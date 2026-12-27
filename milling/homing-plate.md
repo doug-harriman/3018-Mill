@@ -38,7 +38,7 @@ Connection:
 %PROBE_FEEDRATE_A = 50
 %PROBE_FEEDRATE_B = 20
 %PROBE_MAJOR_RETRACT = 10  ;distance of retract before probing opposite side
-%Z_PROBE = 	; Lift out of hole and Max Z probe
+%Z_PROBE = 6	; Lift out of hole and Max Z probe
 %Z_PROBE_KEEPOUT = 5	;distance (X&Y) from edge of hole for Z probe 
 %Z_FINAL = 5	;final height above probe
 
